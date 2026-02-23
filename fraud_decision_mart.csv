@@ -1,0 +1,6 @@
+app_id,user_name,fraud_score,final_decision
+101,Rob,0,APPROVE
+102,Fraudster_99,100,DECLINE
+103,Jane Smith,0,APPROVE
+104,Synthetic_Age_ID,50,MANUAL REVIEW
+105,Bob Ross,0,APPROVE

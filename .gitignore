@@ -1,0 +1,18 @@
+# Local Virtual Environment (never upload this!)
+venv/
+ENV/
+bin/
+lib/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache (makes your repo look messy)
+__pycache__/
+*.py[cod]
+
+# Sensitive Info (If you ever use API keys)
+.env
+
+# MacOS system files
+.DS_Store
