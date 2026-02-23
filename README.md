@@ -1,7 +1,7 @@
 # 🛡️ Fraud-Flow-Engine: Synthetic ID Detection
 
 ## 📌 Project Overview
-An **Analytics Engineering** pipeline built to detect Synthetic Identity patterns in credit applications. This tool uses a weighted scoring engine to evaluate risk based on identity consistency and digital footprint.
+An **Analytics Engineering** pipeline built to detect Synthetic Identity patterns in new login creation.  This tool uses a weighted scoring engine to evaluate risk based on identity consistency and digital footprint.
 
 ## 🏗️ The Architecture
 The project follows the **Medallion Architecture** to ensure data quality:
